@@ -69,7 +69,9 @@ permalink: /resume/
   {% if site.data.resume.stack %}
     <section class="resume-section">
       <h2>Tech Stack</h2>
-      <p class="resume-stack">{{ site.data.resume.stack }}</p>
+      {% for category in site.data.resume.stack %}
+        <p class="resume-stack"><strong>{{ category[0] | escape }}:</strong> {{ category[1] | escape }}</p>
+      {% endfor %}
     </section>
   {% endif %}
 </div>

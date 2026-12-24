@@ -5,19 +5,26 @@ github: github.com/owenniles
 linkedin: linkedin.com/in/owenniles
 
 experience:
+  - company: Equall
+    title: Software Engineer
+    location: New York, NY
+    dates: Aug 2026–Present
+    description: AI-enabled services for ECVC attorneys
+    bullets:
+      - Coordinated a three-person team and built the backend to standardize legal diligence findings, enabling Equall to expand beyond cap table tie-outs into governance and personnel diligence
+      - Proposed and built Equall's MCP server and plugins for Claude and ChatGPT, letting attorneys ask questions about a company's records and trace answers back to source documents
+      - Migrating agent orchestration from Prefect to Restate to improve the reliability of Equall's AI chat platform
+
   - company: Moment
     title: Founding Software Engineer
     location: New York, NY
     dates: Dec 2022–Jun 2026
     description: The AI operating system for investment management
     bullets:
-      - Iteratively redesigned MCP tools for Moment's portfolio construction agent based on patterns of misuse, enabling it to reliably research bonds that improve client portfolio performance
-      - Led full-stack initiatives to add real-time advanced bond spread analytics and tax-aware yields to the Moment platform, fulfilling a requirement from Moment's largest enterprise customer
-      - Introduced oapi-codegen to generate type-safe server stubs from OpenAPI specs, eliminating drift between API docs and implementation
-      - Distributed auto-generated Python protobuf bindings as a pip/uv-installable package, replacing a fragile manual workflow of copying bindings between applications
-      - Built a local testing workflow for Moment's AWS MWAA pipelines, cutting iteration time from hour-long cloud deployments to minutes
       - Co-built Moment's first accounting system, a workhorse that tracked more than $10B in fixed income holdings for several years
       - Implemented Moment's first FIX trading and trade booking integrations, which handled more than $1B in trading volume over several years of use
+      - Iteratively redesigned MCP tools for Moment's portfolio construction agent based on patterns of misuse, enabling it to reliably research bonds that improve client portfolio performance
+      - Led full-stack initiatives to add real-time advanced bond spread analytics and tax-aware yields to the Moment platform, fulfilling a requirement from Moment's largest enterprise customer
 
   - company: Whist
     title: Software Engineer
@@ -52,4 +59,8 @@ education:
     location: Cambridge, MA
     year: "2022"
 
-stack: "Git & GitHub, Go, Docker, Postgres, TimescaleDB, Protobuf & gRPC, AWS, Linear, Python, Notion, Terraform, TypeScript, React, Airflow"
+stack:
+  Languages & Frameworks: Go, Python, TypeScript, React, SvelteKit, FastAPI
+  Infrastructure & Observability: AWS, Docker, Kubernetes, Terraform, Argo CD, Datadog, OpenTelemetry
+  Data & Distributed Systems: PostgreSQL, TimescaleDB, Kafka, Protobuf, gRPC, Airflow, Prefect, Restate
+  AI & Agent Infrastructure: MCP, Codex, Sandboxed Execution, Durable Execution
