@@ -16,15 +16,16 @@ experience:
       - Migrating agent orchestration from Prefect to Restate to improve the reliability of Equall's AI chat platform
 
   - company: Moment
-    title: Founding Software Engineer
+    title: "Founding Engineer (Employee #2 → Series C)"
     location: New York, NY
     dates: Dec 2022–Jun 2026
     description: The AI operating system for investment management
     bullets:
-      - Co-built Moment's first accounting system, a workhorse that tracked more than $10B in fixed income holdings for several years
-      - Implemented Moment's first FIX trading and trade booking integrations, which handled more than $1B in trading volume over several years of use
-      - Iteratively redesigned MCP tools for Moment's portfolio construction agent based on patterns of misuse, enabling it to reliably research bonds that improve client portfolio performance
-      - Led full-stack initiatives to add real-time advanced bond spread analytics and tax-aware yields to the Moment platform, fulfilling a requirement from Moment's largest enterprise customer
+      - Rewrote Moment's bond analytics engine, building a distributed Kafka pipeline capable of processing 100K–200K calculations per second across 4M bonds
+      - Replaced large in-memory Go maps with disk-backed B+ trees across multiple backend services, reducing memory consumption by up to 80%
+      - Implemented option-adjusted spreads, Z-spreads, and personalized after-tax yields across US, UK, and Swiss tax regimes, fulfilling a requirement from Moment's largest enterprise customer
+      - Implemented the core accounting state machine tracking intraday cash balances, tax lots, and securities positions across $10B in client assets, powering pre-trade risk checks and portfolio construction
+      - Built and certified Moment's first FIX integration with a custodian's undocumented back-office system, automating the booking of over $1B in bond trades
 
   - company: Whist
     title: Software Engineer
